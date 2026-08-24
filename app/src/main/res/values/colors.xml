@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Green -->
+    <color name="primary_green">#2E8B32</color>
+    <color name="primary_green_dark">#237027</color>
+    <color name="primary_green_light">#EAF6E8</color>
+
+    <!-- Secondary -->
+    <color name="secondary_green">#4CAF50</color>
+    <color name="light_green">#F1F9EF</color>
+    <color name="soft_green">#E8F5E9</color>
+
+    <!-- Background -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#FAFCF9</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#171717</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+    <!-- Border -->
+    <color name="border">#E2E8E0</color>
+    <color name="border_green">#B7D6B2</color>
+
+    <!-- Status -->
+    <color name="success">#2E8B32</color>
+    <color name="success_light">#E8F5E9</color>
+
+    <color name="warning">#F5A623</color>
+    <color name="warning_light">#FFF4DE</color>
+
+    <color name="error">#E53935</color>
+    <color name="error_light">#FFEBEE</color>
+
+    <!-- Black / Gray -->
+    <color name="black">#000000</color>
+    <color name="dark_gray">#333333</color>
+    <color name="gray">#777777</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="error_red">#D32F2F</color>
+</resources>
